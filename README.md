@@ -1,16 +1,19 @@
-## Hi there 👋
+Olá, eu sou o Yerik
 
-<!--
-**yerikbraga/yerikbraga** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Desenvolvimento de Sistemas
 
-Here are some ideas to get you started:
+Sou estudante de Desenvolvimento de Sistemas, interessado em tecnologia, programação e desenvolvimento de software.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Atualmente estou aprendendo novas linguagens, desenvolvendo projetos e aprimorando minhas habilidades através do curso técnico.
+
+Tecnologias e ferramentas
+
+C
+
+Python
+
+SQL
+
+SQLite
+
+Git e GitHub
