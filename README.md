@@ -44,6 +44,14 @@ Utilizo este espaço para documentar meus estudos, compartilhar códigos e acomp
 
 ---
 
+### Projetos do Ensino Médio Técnico
+
+Repositório com atividades, exercícios e projetos desenvolvidos durante minha formação em Desenvolvimento de Sistemas.
+
+[ Acessar repositório ](https://github.com/yerikbraga/Projetos-no-EM-tecnico)
+
+---
+
 ## OBJETIVOS
 
 - Aprimorar meus conhecimentos em programação.
