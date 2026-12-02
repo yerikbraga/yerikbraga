@@ -17,3 +17,26 @@ SQL
 SQLite
 
 Git e GitHub
+
+
+Atualmente estudando:
+
+Lógica de programação
+
+Linguagem C
+
+Python
+
+Banco de dados
+
+Desenvolvimento de sistemas
+
+Objetivos
+
+Aprimorar minhas habilidades em programação
+
+Desenvolver projetos mais complexos
+
+Ingressar na faculdade de Engenharia de Computação
+
+Aprender novas tecnologias
